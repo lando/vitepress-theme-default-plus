@@ -178,7 +178,7 @@ jobs:
             dirs: ./
           - name: lando/phpmyadmin
             dirs: ./
-          - name: lando/platformsh
+          - name: lando/upsun
             dirs: ./
           - name: lando/postgres
             dirs: ./
