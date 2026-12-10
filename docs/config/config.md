@@ -418,11 +418,11 @@ Once you have you should be able to use all the things below.
               link: 'https://docs.lando.dev/pantheon',
             },
             {
-              text: 'Platform.sh (beta)',
-              link: 'https://docs.lando.dev/platformsh',
+              text: 'Upsun',
+              link: 'https://docs.lando.dev/upsun',
               alert: {
-                text: 'DEPRECATED!',
-                type: 'danger',
+                text: 'NEW!',
+                type: 'new',
                 expires: 4125485593000,
               },
             },
