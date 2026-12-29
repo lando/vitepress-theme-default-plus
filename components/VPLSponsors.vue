@@ -48,7 +48,7 @@
 </template>
 
 <script setup>
-import yaml from 'js-yaml';
+import {load} from 'js-yaml';
 
 import {computed, onMounted, ref} from 'vue';
 import {useData} from 'vitepress';
@@ -102,7 +102,7 @@ onMounted(async () => {
     switch (extname(url.pathname)) {
       case '.yaml':
       case '.yml':
-        data.value = yaml.load(await response.text());
+        data.value = load(await response.text());
         break;
       default:
         data.value = await response.json();
